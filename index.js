@@ -42,7 +42,6 @@ app.use((req, res, next) => {
     next();
 });
 
-app.use(express.json());
 app.use(prefix, express.static(distDir));
 
 app.use(function (req, res, next) {
