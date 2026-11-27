@@ -9,10 +9,16 @@
     "docs:build": "NODE_OPTIONS=--openssl-legacy-provider vuepress build docs"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.22.3"
   },
   "devDependencies": {
     "vuepress": "^1.9.10",
     "vuepress-plugin-mermaidjs": "^1.8.0"
+  },
+  "overrides": {
+    "proxy-addr": "2.0.8",
+    "express": {
+      "body-parser": "1.20.9"
+    }
   }
 }
