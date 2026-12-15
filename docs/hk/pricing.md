@@ -14,10 +14,6 @@ WINkLink 價格服務專註於數字貨幣價格對，為去中心化應用（DA
 
 ## 支持的價格對列表及配置
 
-::: tip
-**WIN-TRX 與 WIN-USD 正從 6 位精度遷移至 10 位精度。** 標記為**即將停用**的 6 位精度餵價將於 **2026 年 12 月 15 日**停止更新，請在此之前切換到標記為**新**的 10 位精度餵價。
-:::
-
 ### 主網
 
 | 價格對         | 精度       | 合約地址（代理）                           |
@@ -59,10 +55,8 @@ WINkLink 價格服務專註於數字貨幣價格對，為去中心化應用（DA
 | USDT-TRX    | 6        | [TUfV7S4RYtdmBvtHzedfFPVsK9nvndtETp](https://tronscan.org/#/contract/TUfV7S4RYtdmBvtHzedfFPVsK9nvndtETp) |
 | USDT-USD    | 6        | [TKePc46n5CiUCR8LL788TFeKA4kjvNnuem](https://tronscan.org/#/contract/TKePc46n5CiUCR8LL788TFeKA4kjvNnuem) |
 | WBTC-USD    | 6        | [TCYS6aj9shB6rZNpTCqSkN1aTwkSnz1wHq](https://tronscan.org/#/contract/TCYS6aj9shB6rZNpTCqSkN1aTwkSnz1wHq) |
-| WIN-TRX <span class="feed-badge" role="note" tabindex="0" aria-label="即將停用，2026-12-15 停止更新" data-tip="2026-12-15 停止更新">即將停用</span>     | 6        | [TQvCG1U2jGTVwXLqvFWR27LDtEJZVgRbEg](https://tronscan.org/#/contract/TQvCG1U2jGTVwXLqvFWR27LDtEJZVgRbEg) |
-| WIN-TRX <span class="feed-badge feed-badge--new">新</span>     | 10       | [THrLvtop6pv3dwmcNzxh5ArVjYpe4wUBaX](https://tronscan.org/#/contract/THrLvtop6pv3dwmcNzxh5ArVjYpe4wUBaX) |
-| WIN-USD <span class="feed-badge" role="note" tabindex="0" aria-label="即將停用，2026-12-15 停止更新" data-tip="2026-12-15 停止更新">即將停用</span>     | 6        | [TSCef3LT3jpLwwXCWhZe3hZoMsYk1ZLif2](https://tronscan.org/#/contract/TSCef3LT3jpLwwXCWhZe3hZoMsYk1ZLif2) |
-| WIN-USD <span class="feed-badge feed-badge--new">新</span>     | 10       | [TC3fqP3wRRorkxvcxpHNNCLD3asyDLZGHC](https://tronscan.org/#/contract/TC3fqP3wRRorkxvcxpHNNCLD3asyDLZGHC) |
+| WIN-TRX     | 10       | [THrLvtop6pv3dwmcNzxh5ArVjYpe4wUBaX](https://tronscan.org/#/contract/THrLvtop6pv3dwmcNzxh5ArVjYpe4wUBaX) |
+| WIN-USD     | 10       | [TC3fqP3wRRorkxvcxpHNNCLD3asyDLZGHC](https://tronscan.org/#/contract/TC3fqP3wRRorkxvcxpHNNCLD3asyDLZGHC) |
 | WSTUSDT-TRX | 6        | [TKcTU5vCPqBBfuULEGXg9kkLx6Tzs2Zo3x](https://tronscan.org/#/contract/TKcTU5vCPqBBfuULEGXg9kkLx6Tzs2Zo3x) |
 | USDDOLD-USD | 6        | [TJrtqTiWkzsdCSU7Jz4JiBswc3Sv8FCw1i](https://tronscan.org/#/contract/TJrtqTiWkzsdCSU7Jz4JiBswc3Sv8FCw1i) |
 | USDDOLD-TRX | 6        | [TGJ7FspL9bftnXKrRFah1yU7VxHkgBpzVB](https://tronscan.org/#/contract/TGJ7FspL9bftnXKrRFah1yU7VxHkgBpzVB) |
@@ -114,10 +108,8 @@ WINkLink 價格服務專註於數字貨幣價格對，為去中心化應用（DA
 | USDT-TRX    | 6        | [TVZjuqiJNNuLQAQoPAFfUqvYUxhZYkUX5Z](https://nile.tronscan.org/#/contract/TVZjuqiJNNuLQAQoPAFfUqvYUxhZYkUX5Z) |
 | USDT-USD    | 6        | [TT2ETLY1Mmx2DKYT9S6fMvKGPqbWH3LDEJ](https://nile.tronscan.org/#/contract/TT2ETLY1Mmx2DKYT9S6fMvKGPqbWH3LDEJ) |
 | WBTC-USD    | 6        | [TSBoimXw9Mgx7u5A6eC3yfTimn1jfUWAKE](https://nile.tronscan.org/#/contract/TSBoimXw9Mgx7u5A6eC3yfTimn1jfUWAKE) |
-| WIN-TRX <span class="feed-badge" role="note" tabindex="0" aria-label="即將停用，2026-12-15 停止更新" data-tip="2026-12-15 停止更新">即將停用</span>     | 6        | [TP7aHYuXUkKPKsojs9BNJDVyAJeQ2KtfCj](https://nile.tronscan.org/#/contract/TP7aHYuXUkKPKsojs9BNJDVyAJeQ2KtfCj) |
-| WIN-TRX <span class="feed-badge feed-badge--new">新</span>     | 10       | [TV7Y32LHvGE1zMLYLKMZR4kaaD7Zvspm9T](https://nile.tronscan.org/#/contract/TV7Y32LHvGE1zMLYLKMZR4kaaD7Zvspm9T) |
-| WIN-USD <span class="feed-badge" role="note" tabindex="0" aria-label="即將停用，2026-12-15 停止更新" data-tip="2026-12-15 停止更新">即將停用</span>     | 6        | [TYYMqsRNZTwsiFkRtn2NewvXT9GnnsPBH9](https://nile.tronscan.org/#/contract/TYYMqsRNZTwsiFkRtn2NewvXT9GnnsPBH9) |
-| WIN-USD <span class="feed-badge feed-badge--new">新</span>     | 10       | [TAf7mTYnbG7YZhLCNuefwWKpoLMzrAtRqq](https://nile.tronscan.org/#/contract/TAf7mTYnbG7YZhLCNuefwWKpoLMzrAtRqq) |
+| WIN-TRX     | 10       | [TV7Y32LHvGE1zMLYLKMZR4kaaD7Zvspm9T](https://nile.tronscan.org/#/contract/TV7Y32LHvGE1zMLYLKMZR4kaaD7Zvspm9T) |
+| WIN-USD     | 10       | [TAf7mTYnbG7YZhLCNuefwWKpoLMzrAtRqq](https://nile.tronscan.org/#/contract/TAf7mTYnbG7YZhLCNuefwWKpoLMzrAtRqq) |
 | WSTUSDT-TRX | 6        | [TZGEUihByCHG79Hbpider6pGZfY9S8ct6P](https://nile.tronscan.org/#/contract/TZGEUihByCHG79Hbpider6pGZfY9S8ct6P) |
 | USDDOLD-USD | 6        | [THoshmYmTfmcNTqYLKAhMYTDNYBhJH3mbt](https://nile.tronscan.org/#/contract/THoshmYmTfmcNTqYLKAhMYTDNYBhJH3mbt) |
 | USDDOLD-TRX | 6        | [TKxxkv4CkJANRVNay8C2eY9E2zMjmWViE7](https://nile.tronscan.org/#/contract/TKxxkv4CkJANRVNay8C2eY9E2zMjmWViE7) |
