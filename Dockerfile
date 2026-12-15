@@ -27,6 +27,8 @@ RUN apk upgrade --no-cache \
               /usr/local/bin/yarn /usr/local/bin/yarnpkg /opt/yarn-* /root/.npm
 COPY --from=builder /winklink-doc/docs/.vuepress/dist ./docs/.vuepress/dist
 COPY index.js ./index.js
+# Without this, Express puts stack traces and file paths in error replies.
+ENV NODE_ENV=production
 USER node
 EXPOSE 8085
 CMD ["node", "index.js"]

@@ -17,7 +17,13 @@ app.use(function (req, res, next) {
     // The docs are never meant to be framed; the two headers cover old and
     // current browsers respectively.
     res.header('X-Frame-Options', 'DENY');
-    res.header('Content-Security-Policy', "frame-ancestors 'none'");
+    // Express replaces this header with its own "default-src 'none'" on
+    // directory redirects and error replies, so set it as the headers go out.
+    const writeHead = res.writeHead;
+    res.writeHead = function (...args) {
+        res.setHeader('Content-Security-Policy', "frame-ancestors 'none'");
+        return writeHead.apply(res, args);
+    };
     next();
 });
 
