@@ -1,7 +1,9 @@
 # ---- build stage: builds the VuePress 1 static site (never shipped/scanned) ----
-# Base images are pinned by digest so that building the same commit yields the
-# same OS package set wherever it is built (the dev handover scan then covers
-# the image OP builds; see winklink-cicd/security/image-ledger/README.md).
+# Base images are pinned by digest so that every build of a commit starts from
+# the same base layer (see winklink-cicd/security/image-ledger/README.md). The
+# runtime stage then runs `apk upgrade`, which only moves OS packages forward
+# from that base, so the image OP builds may carry newer packages than the one
+# the dev handover scan covered.
 # Bump the digests with each release, never remove them:
 #   docker buildx imagetools inspect <image:tag> | grep Digest
 FROM node:24.22.1-alpine3.23@sha256:4b00b6d1aa138805aace94cc2482808f2b4f01e5e9c9f8cdc0e217fd70600ef9 AS builder
